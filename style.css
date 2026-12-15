@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+}
+
+#teller {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.groen {
+  color: green;
+}
+
+.oranje {
+  color: orange;
+}
+
+.rood {
+  color: red;
+}
+
+#waarschuwing {
+  font-size: 18px;
+  font-weight: bold;
+  min-height: 25px;
+}
+
+button {
+  font-size: 16px;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+}
